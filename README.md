@@ -68,3 +68,12 @@ Dessa forma, o sistema prioriza as funcionalidades essenciais para a organizaç�
 ![Diagrama de domínio](./docs/Diagrama%20de%20Classes/Diagrama_de_classes_loja_videogames_dominio.jpg)
 
 # 3. [Documentação do Projeto](./Documentação%20do%20Projeto.md)
+
+# 4. Conclusão
+
+Minha maior dificuldade foi ter certeza se meu sistema está correto, se estou fazendo os casos de uso e os diagramas da forma certa. Depois da construção da docummentação de casos de uso sinto que a construção do diagrama de classes foi mais tranquila, mas eu tinha dúvidas constanstes sobre a construção. Constantammente chequei os slides de apresentação de aulas como também consultei o ChatGPT para correção dos UML, dessa forma, sinto que fixou melhor o conhecimento e consegui aperfeiçoar a criação tanto dos casos de uso como dos diagramas. 
+Ao desenvolver o trabalho utilizei o draw.io para criação do diagrama de classes e casos de uso e do mermaid para criação do diagrama de sequência.
+
+# 5 Declaração de uso de IA
+
+Como antes mencionado, usei o ChatGPT para correção e estudo conjunto dos diagramas. Existe um modo que ele desenvolve perguntas pertinentes ao assunto e dessa forma não fui completamente leniente a ele, surgindo de mim a resposta com o auxílio dele. Além de correções de texto na apresentação do readme, os mockups foram feitos com a ferramente de geração de imagens da IA e posteriormente editadas por mim. As informações das imagens foram pedidas e dividas por mim, com ele gerando só a representação visual.
