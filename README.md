@@ -76,4 +76,4 @@ Ao desenvolver o trabalho utilizei o draw.io para criação do diagrama de class
 
 # 5 Declaração de uso de IA
 
-Como antes mencionado, usei o ChatGPT para correção e estudo conjunto dos diagramas. Existe um modo que ele desenvolve perguntas pertinentes ao assunto e dessa forma não fui completamente leniente a ele, surgindo de mim a resposta com o auxílio dele. Além de correções de texto na apresentação do readme, os mockups foram feitos com a ferramente de geração de imagens da IA e posteriormente editadas por mim. As informações das imagens foram pedidas e dividas por mim, com ele gerando só a representação visual.
+Como antes mencionado, usei o ChatGPT para correção e estudo conjunto dos diagramas. Existe um modo que ele desenvolve perguntas pertinentes ao assunto e dessa forma não fui completamente leniente a ele, surgindo de mim a resposta com o auxílio dele. Além de correções de texto na apresentação do readme, os mockups foram feitos com a ferramente de geração de imagens da IA e posteriormente editadas por mim. As informações das imagens foram pedidas e divididas por mim, com ele gerando só a representação visual.
