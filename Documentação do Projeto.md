@@ -56,5 +56,5 @@ RN07 | A prorrogação do prazo de devolução de um jogo alugado somente poder�
 
 # Diagrama de casos de uso
 
-![Diagrama de casos de uso](./docs/Casos%20de%20Uso/diagrama_casos_uso_loja_videogames.jpg)
+![Diagrama de casos de uso](./docs/Casos%20de%20Uso/diagrama_casos_uso_loja_videogame.jpg)
 
